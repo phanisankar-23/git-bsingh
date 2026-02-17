@@ -1,1 +1,1 @@
-print(fire and cool)
+print(fire and cool);
